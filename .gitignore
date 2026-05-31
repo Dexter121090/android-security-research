@@ -1,0 +1,22 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Données sensibles (ne jamais versionner)
+*.pcap
+*.cap
+*.log
+captures/
+raw_data/
+
+# Environnements virtuels
+venv/
+__pycache__/
+*.pyc
